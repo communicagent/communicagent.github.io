@@ -1,2 +1,1 @@
-# communicagent.github.io
-Resources for teaching and learning with generative AI in communication science
+The repository will be updated as we add resources.
