@@ -1,0 +1,4 @@
+# Keep the title identical to the heading in README.md, otherwise the site shows both.
+title: Teaching and Learning with Generative AI in Communication Science
+description: Literature and resources for undergraduate and graduate education at the University of Amsterdam
+theme: jekyll-theme-primer
