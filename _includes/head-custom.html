@@ -1,0 +1,11 @@
+<script>
+  // Open links to other websites in a new tab. Links to a section of this page stay in the same tab.
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href^='http']").forEach(function (link) {
+      if (link.host !== location.host) {
+        link.target = "_blank";
+        link.rel = "noopener";
+      }
+    });
+  });
+</script>

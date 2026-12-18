@@ -1,4 +1,9 @@
-# Keep the title identical to the heading in README.md, otherwise the site shows both.
+# Keep the two titles identical, otherwise the site shows an extra heading at the top.
 title: Teaching and Learning with Generative AI in Communication Science
 description: Literature and resources for undergraduate and graduate education at the University of Amsterdam
 theme: jekyll-theme-primer
+defaults:
+  - scope:
+      path: README.md
+    values:
+      title: Teaching and Learning with Generative AI in Communication Science

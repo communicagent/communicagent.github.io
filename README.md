@@ -1,5 +1,7 @@
 # Teaching and Learning with Generative AI in Communication Science
 
+![Animated book with a turning page](logo.svg)
+
 Literature and resources on teaching and learning with generative AI (GenAI) in communication science, at undergraduate and graduate level at the University of Amsterdam (UvA).
 
 - [Rules and support](#rules-and-support): what the UvA allows, which tools to use, who can help, and how to set rules for your own course
